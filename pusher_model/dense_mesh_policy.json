@@ -1,0 +1,35 @@
+{
+  "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+  "decision_order": [
+    "require valid original stationary stable label, digest-bound raw force sets and consistency with saved source meshes",
+    "any dense minima on opposite sides of the floor: inconclusive_cell_disagreement",
+    "all dense minima below the floor: refined_instability",
+    "for each force cell if either its original finest or dense minimum is negative and their difference exceeds 0.02 THz: inconclusive_mesh_convergence",
+    "if originally borderline or any dense minimum is within 0.02 THz of the floor, require an independent force cell; if absent: inconclusive_missing_independent",
+    "if available dense independent and primary minima differ by more than 0.02 THz: inconclusive_cell_disagreement",
+    "otherwise: qualified"
+  ],
+  "discovery": "Registered during collection after independent follow-up of both PrBi mixed-mode observations found a refined-grid threshold crossing. The same rule applies to all families, splits and emitted endpoints.",
+  "force_cells": "primary and every independent force-cell archive available for this exact reference receipt",
+  "format": "pusher-chgnet-dense-q-qualification-v1",
+  "frequencies": "signed THz from the saved symmetrized IFCs; all branches at every grid wavevector",
+  "frequency_floor_thz": -0.1,
+  "mesh_center": "Gamma",
+  "mesh_dimensions": "componentwise maximum across all available original finest grids, then max(32, 2*n) per axis",
+  "mesh_finest_multiplier": 2,
+  "mesh_minimum_per_axis": 32,
+  "near_floor_inclusive": true,
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "reference_protocol": "d16801d1fd911d1c6eb50e2003bacf02cd4d39be1c24d790d8c4ad54ca398585",
+  "registered_at": "2026-12-02T16:42:36+09:00",
+  "scope": "every originally stationary, stable endpoint in every split, including original and supplemental cohorts and exact model emissions",
+  "selection": "retain resolved qualified observations, reapply original within-parent matcher and representative rule; retain all base attempts and dense decisions in the evidence ledger",
+  "soft_convergence_thz": 0.02,
+  "stationarity_force_max_ev_a": 0.001,
+  "threshold_inclusive": true,
+  "translation_exclusions": "exactly three mass-weighted rigid translations at Gamma using the original projection/degeneracy algorithm"
+}

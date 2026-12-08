@@ -1,0 +1,51 @@
+{
+  "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+  "convergence_tolerance_thz": 0.02,
+  "dense_policy_sha256": "a7cb6a5b446714feb889b0dfceb2127135f1dda27ab42b9bd4b1f750c8efaa8f",
+  "discovery": "Registered after an independent larger-cell measurement of the CdN training mixed-sign family found a change from a stable primary spectrum to an unstable larger-cell spectrum for mp-1008918-single-minus. Older snapshots and the original 3x3x3 signed-force receipts are retained.",
+  "discovery_evidence": "full_pool/cross_checks/mp-1008918-single-minus/comparison.json",
+  "displacement_angstrom": 0.01,
+  "force_tolerance_ev_a": 0.001,
+  "format": "pusher-chgnet-range-qualification-v1",
+  "frequency_floor_thz": -0.1,
+  "group_rule": "Any compatible existing independently measured observation that matches the canonical group and shows a real-space floor conflict vetoes that group. Preserve each signed observation, donor receipt and decision. Export only representatives with a positive exact target range receipt and a positive family parent range receipt. Untested siblings retain their base/dense evidence and have no exact real-space label.",
+  "identity": "Ordered species, isotope masses, atomic coordinates, lattice, sign conventions, central displacement, conditioned IFC convention and pinned CHGNet checkpoint must match. The frozen source and extension protocols and each geometry SHA are recorded. The same saved baseline may be reused; independent CPU/GPU baseline differences are reported.",
+  "larger_force_cell": [
+    4,
+    4,
+    4
+  ],
+  "mesh": "Shared componentwise max(32, twice the maximum originally stored finest axis across both cells); compare each cell on half of that grid and on the full grid.",
+  "mesh_center": "Gamma",
+  "mesh_finest_multiplier": 2,
+  "mesh_minimum_per_axis": 32,
+  "native_larger_settings_sha256": "564f14dfda35b1fffe1634600b2877209a759487db35ac1f91ef919bb4e72cfe",
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "parent_rule": [
+    "the exact original parent must be an admitted stationary saddle",
+    "both force arrays must pass <=0.001 eV/angstrom and both force cells must have a nontranslational frequency < -0.10 THz on the common grid",
+    "record each minimizing q and branch; the admitted parent roster and primary conditioning remain the frozen original values"
+  ],
+  "primary_force_cell": [
+    3,
+    3,
+    3
+  ],
+  "reference_protocol": "d16801d1fd911d1c6eb50e2003bacf02cd4d39be1c24d790d8c4ad54ca398585",
+  "registered_at": "2026-12-02T17:17:46+09:00",
+  "resource_rule": "Pending remains visible. A terminal resource-unresolved case requires preserved measured costs and failure evidence after applicable local execution routes; no inferred labels.",
+  "scope": "Every canonical within-family dense-qualified model group from a complete source, in all splits. Retain the source canonical representative; do not replace it after observing its 4x4x4 result. Check an exact original parent once per family with at least one eligible group.",
+  "target_rule": [
+    "require a positive exact original and dense-mesh qualification",
+    "both exact force arrays must have maximum site force <=0.001 eV/angstrom",
+    "if one common-grid signed minimum falls below -0.10 THz and the other does not, mark real_space_conflict; if both fall below, mark real_space_instability",
+    "require floor classification unchanged across half/full q in each cell; if either minimum is negative, the absolute half/full difference must be <=0.02 THz",
+    "for two stable dense minima their absolute difference must be <=0.02 THz",
+    "otherwise qualified"
+  ],
+  "translation_exclusions": "Exactly three projected rigid translations at Gamma, as in the frozen dense policy."
+}

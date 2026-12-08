@@ -1,0 +1,71 @@
+{
+  "allow_tf32": false,
+  "calculator": "CHGNet",
+  "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+  "chgnet_version": "0.4.2",
+  "coarse_max_reciprocal_spacing_inv_angstrom": 0.1,
+  "coarse_mesh": [
+    4,
+    4,
+    4
+  ],
+  "default_masses": "ASE standard atomic masses; optional supplied isotope masses",
+  "displacement_angstrom": 0.01,
+  "dtype": "float32",
+  "fc_symmetrization": "phonopy_translation_permutation_level_2",
+  "fine_mesh": [
+    8,
+    8,
+    8
+  ],
+  "finite_difference": "signed_central_cartesian_all_sites",
+  "force_supercell_matrix": [
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      3
+    ]
+  ],
+  "forces": "energy_gradient",
+  "format": "pusher-chgnet-settings-v1",
+  "independent_if_borderline": true,
+  "independent_min_face_height_angstrom": 20.0,
+  "independent_supercell_matrix": [
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      4
+    ]
+  ],
+  "max_extra_refinements": 1,
+  "mesh_center": "Gamma",
+  "method": "chgnet_poc",
+  "min_supercell_face_height_angstrom": 14.0,
+  "model_version": "0.3.0",
+  "nac": "none",
+  "phonopy_version": "4.11.0",
+  "primitive_axes": "supplied_cell",
+  "stress_weight": "ASE GPa",
+  "symmetry": "no_point_group",
+  "unit_frequency_factor_thz": 15.633302
+}
