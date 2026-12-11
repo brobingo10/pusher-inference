@@ -6,6 +6,7 @@ from torch import nn
 from .data import GraphBatch, make_parent
 from .geometry import cell_frame, group_mean
 from .model import mlp
+from .mode_projection import project_mode_displacements
 from .one_pass import _residual_subspace
 from .phonon_diffusion import ParentEncoder, condition_batch
 from .saddle_generator import frac_after_field
@@ -26,7 +27,7 @@ class FlowContext:
     pooled: torch.Tensor
     site_axes: torch.Tensor
     parent_edge_body: torch.Tensor
-    mode_projector: torch.Tensor
+    mode_factors: list[tuple[torch.Tensor, torch.Tensor]]
     site_masses: torch.Tensor
     total_masses: torch.Tensor
     site_counts: list[int]
@@ -58,7 +59,7 @@ class CrystalVelocity(nn.Module):
         with torch.autocast(device_type=positions.device.type, enabled=False):
             axes = context.site_axes
             body = (axes.mT @ positions.unsqueeze(-1)).squeeze(-1)
-            parallel = (context.mode_projector @ positions.flatten()).reshape_as(positions)
+            parallel = project_mode_displacements(positions, context.mode_factors, context.site_counts)
             mode_body = (axes.mT @ parallel.unsqueeze(-1)).squeeze(-1)
             edges = context.parent_edge_body + body[neighbor] - body[center]
             edges = torch.cat((edges, edges.norm(dim=1, keepdim=True)), dim=1) / self.cutoff
@@ -94,14 +95,14 @@ class FlowMatchingGenerator(nn.Module):
             parent_delta = graph.frac[neighbor] + graph.image.to(graph.frac) - graph.frac[center]
             parent_edge = (graph.lattice[graph.node_batch[center]] @ parent_delta.unsqueeze(-1))
             parent_edge_body = (axes[center].mT @ parent_edge).squeeze(-1)
-            masses, projectors = [], []
+            masses, mode_factors = [], []
             for cell in cells:
                 root_mass, basis = _residual_subspace(cell, nodes)
                 root = root_mass.repeat_interleave(3)
-                # Physical Cartesian projector from an orthonormal mass-weighted basis.
-                projectors.append((basis @ basis.T) * root[None, :] / root[:, None])
+                # Keep the mass-weighted basis and mass factors, not a dense projector.
+                mode_factors.append((root, basis))
                 masses.append(root_mass.square())
-            return FlowContext(graph, nodes, pooled, axes, parent_edge_body, torch.block_diag(*projectors),
+            return FlowContext(graph, nodes, pooled, axes, parent_edge_body, mode_factors,
                                torch.cat(masses), torch.stack([mass.sum() for mass in masses]),
                                [len(mass) for mass in masses])
 
