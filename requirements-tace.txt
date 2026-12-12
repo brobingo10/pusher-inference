@@ -1,0 +1,9 @@
+# Standalone environment for the TACE flow on Python 3.12.
+torch==2.10.0
+numpy==1.26.4
+scipy==1.17.1
+ase==3.29.0
+matscipy==1.1.1
+torch-geometric==2.8.1
+e3nn==0.6.0
+tace @ https://github.com/xvzemin/tace/archive/81f65a4c188bd09cec8d1419388f7afdcc1b6fd0.tar.gz#sha256=a3158e01313a8649d8be2ee312eb8a40bca051626ee6723b92c3478f149266d2

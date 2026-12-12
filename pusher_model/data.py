@@ -22,6 +22,11 @@ class ParentGraph:
     phi_mask: Tensor
     harmonic_step: Tensor
 
+    def fractional_edges(self) -> Tensor:
+        """Displacements to the indexed periodic images, including on-site blocks."""
+        center, neighbor = self.edge_index
+        return self.frac[neighbor] + self.image.to(self.frac) - self.frac[center]
+
 
 @dataclass
 class GraphBatch(ParentGraph):
