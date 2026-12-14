@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       EuTmO3EuTmO3
+_chemical_formula_sum              "Eu2 Tm2 O6"
+_cell_length_a       6.03662008846424
+_cell_length_b       6.03662008846424
+_cell_length_c       8.53707
+_cell_angle_alpha    45.0
+_cell_angle_beta     45.0
+_cell_angle_gamma    60.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Eu  Eu1       1.0  0.07422178634091492  0.9268365208761175  0.0354859906807283  1.0000
+  Tm  Tm1       1.0  0.513255109393322  0.4877981697937826  0.7550096771052183  1.0000
+  O   O1        1.0  0.3329480396916168  0.4222615684875078  0.6233060773255085  1.0000
+  O   O2        1.0  0.33294077173927006  0.997045725398966  0.12330720497787553  1.0000
+  O   O3        1.0  0.004008961287471133  0.6681076888109198  0.9522436328419567  1.0000
+  Eu  Eu2       1.0  0.07421602688461393  0.9268394332897402  0.5354849211548612  1.0000
+  Tm  Tm2       1.0  0.51325578802618  0.4877890573960791  0.25501516263294655  1.0000
+  O   O4        1.0  0.5787888252182992  0.6681062822682838  0.8774672517968638  1.0000
+  O   O5        1.0  0.5787790258554417  0.9970402262179613  0.3774661661570086  1.0000
+  O   O6        1.0  0.004003319610381326  0.42226504522831804  0.4522514464160058  1.0000

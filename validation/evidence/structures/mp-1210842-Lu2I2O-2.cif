@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Lu2I2OLu2I2O
+_chemical_formula_sum              "Lu4 I4 O2"
+_cell_length_a       8.361916
+_cell_length_b       4.180958
+_cell_length_c       15.317711
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Lu  Lu1       1.0  0.2983449710379654  0.7000276583847013  0.09826012717760213  1.0000
+  Lu  Lu2       1.0  0.33725963326448544  0.2000136297820614  0.9228239018335515  1.0000
+  I   I1        1.0  0.4378877388034475  0.6999807268484268  0.7667428646021804  1.0000
+  I   I2        1.0  0.035228983623327936  0.2000508749081287  0.15198143101614095  1.0000
+  O   O1        1.0  0.2865844014097746  0.7000136204763985  0.9664165587070725  1.0000
+  Lu  Lu3       1.0  0.6627387016802155  0.20001003640079304  0.07716873834157567  1.0000
+  Lu  Lu4       1.0  0.7016401614145484  0.6999993950254989  0.901734052859562  1.0000
+  I   I3        1.0  0.9647656713931653  0.1999892467319119  0.8480446721072141  1.0000
+  I   I4        1.0  0.5620936644691437  0.7000304102916107  0.23324856128297186  1.0000
+  O   O2        1.0  0.7134144345013684  0.7000134368684736  0.03357667299688533  1.0000

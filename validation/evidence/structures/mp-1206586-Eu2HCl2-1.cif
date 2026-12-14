@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Eu2HCl2Eu2HCl2
+_chemical_formula_sum              "Eu4 H2 Cl4"
+_cell_length_a       14.784027990854252
+_cell_length_b       5.762539
+_cell_length_c       27.229442
+_cell_angle_alpha    90.0
+_cell_angle_beta     22.940897618679926
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Eu  Eu1       1.0  0.7297803332010483  0.25000402624377976  0.6794619607690695  1.0000
+  Eu  Eu2       1.0  0.7296662411017785  0.7500981373283154  0.09081792731803509  1.0000
+  H   H1        1.0  0.48526213300824483  0.7500207949073749  0.27722997660014725  1.0000
+  Cl  Cl1       1.0  0.8124494018371281  0.25010013702042405  0.047423972360901186  1.0000
+  Cl  Cl2       1.0  0.8125519545026144  0.7500035064788061  0.640083672380858  1.0000
+  Eu  Eu3       1.0  0.26925738912893293  0.7499965853497561  0.4528375119509035  1.0000
+  Eu  Eu4       1.0  0.2692036159776494  0.2501079783282746  0.7779591721390572  1.0000
+  H   H2        1.0  0.4852737224249821  0.25007864411607184  0.7375209477343485  1.0000
+  Cl  Cl3       1.0  0.20320171963886785  0.7501061498528642  0.8150800628751274  1.0000
+  Cl  Cl4       1.0  0.20327317200666134  0.24999804113049373  0.4817063216793025  1.0000

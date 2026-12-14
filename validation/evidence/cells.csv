@@ -1,0 +1,33 @@
+parent,formula,branch,primitive_sites,joint_sites,compact_sites,joint_possible,compact_possible
+mp-1095001,CaZn,path-03/minus,8,8,8 4 4 4,True,True
+mp-1095001,CaZn,path-08/minus,16,8,8 4 4 4,False,False
+mp-1105617,TcB4,path-00/minus,20,40,,True,False
+mp-1105617,TcB4,path-00/plus,20,40,,True,False
+mp-1184353,EuTmO3,path-00/minus,10,40,10 5 10 10,True,True
+mp-1184353,EuTmO3,path-04/minus,10,40,10 5 10 10,True,True
+mp-1206586,Eu2HCl2,path-04/plus,10,40,10 5 10 10,True,True
+mp-1206586,Eu2HCl2,path-05/minus,10,40,10 5 10 10,True,True
+mp-1210842,Lu2I2O,path-02/plus,10,40,10 5 10 10,True,True
+mp-1210842,Lu2I2O,path-06/minus,20,40,10 5 10 10,True,False
+mp-1210842,Lu2I2O,path-09/plus,20,40,10 5 10 10,True,False
+mp-1215498,YbGeAu,path-00/plus,6,48,12 6 6 6,True,True
+mp-1215498,YbGeAu,path-04/plus,12,48,12 6 6 6,True,True
+mp-1219510,Ru3W3C2,path-02/minus,8,32,8 8 8 8,True,True
+mp-1219510,Ru3W3C2,path-06/minus,16,32,8 8 8 8,True,False
+mp-1219510,Ru3W3C2,path-07/plus,24,32,8 8 8 8,False,False
+mp-1219510,Ru3W3C2,path-08/minus,16,32,8 8 8 8,True,False
+mp-1252,ZrBe2,path-03/plus,6,24,12 6 6 6,True,True
+mp-1252,ZrBe2,path-07/plus,24,24,12 6 6 6,True,False
+mp-1256,HoGa2,path-04/minus,12,24,12 6 12 12,True,True
+mp-1256,HoGa2,path-06/minus,9,24,12 6 12 12,False,False
+mp-1256,HoGa2,path-07/plus,24,24,12 6 12 12,True,False
+mp-2240153,MgCrPbO3,path-00/plus,12,48,12 6 12 12,True,True
+mp-2240153,MgCrPbO3,path-04/minus,24,48,12 6 12 12,True,False
+mp-2240153,MgCrPbO3,path-06/minus,24,48,12 6 12 12,True,False
+mp-2240153,MgCrPbO3,path-07/plus,12,48,12 6 12 12,True,True
+mp-33056,Rb6C5,path-00/minus,22,44,11 11 11 11,True,False
+mp-33056,Rb6C5,path-01/plus,11,44,11 11 11 11,True,True
+mp-632401,B,path-00/minus,24,48,,True,False
+mp-632401,B,path-01/plus,24,48,,True,False
+mp-632417,LiHO2,path-01/plus,16,32,8 8 8 8,True,False
+mp-632417,LiHO2,path-03/minus,16,32,8 8 8 8,True,False

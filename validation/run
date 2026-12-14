@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Use the same TACE/OpenEquivariance environment as the local dataset.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+dataset="${PUSHER_DATASET:-$PWD/../02_dataset_creation}"
+export PUSHER_ENV="${PUSHER_ENV:-$PWD/../01_calculator_decision/.local}"
+export PYTHONPATH="$PWD:$dataset:$PUSHER_ENV/oeq"
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTORCH_ALLOC_CONF=expandable_segments:True
+exec "$PUSHER_ENV/env/bin/python" -u -m "validation.$@"

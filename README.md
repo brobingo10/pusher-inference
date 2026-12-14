@@ -2,6 +2,8 @@
 
 This checkout includes a **TACE-OAM-L parent encoder** for training a new flow. The pretrained weights cover the structure encoder. The phonon adapter and velocity network start from random weights and need training before their predictions can be evaluated for stability. The [released inference workflow](#released-inference-workflow) still uses the original `models/flow.pt`.
 
+The [paired validation report](validation/REPORT.md) compares 13 methods on the TACE snapshot. The [structure catalog](validation/evidence/structures/minima.csv) and [archived results](validation/README.md) include the relaxed crystals and their phonon checks.
+
 ## TACE-OAM-L parent encoder
 
 Use a separate Python 3.12 environment for model development. The TACE source revision and checkpoint match the Pusher training dataset. If you already have the checkpoint, use its path in place of the download.

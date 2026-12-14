@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       ZrBe2ZrBe2
+_chemical_formula_sum              "Zr2 Be4"
+_cell_length_a       4.9714239718131
+_cell_length_b       3.7937654438706856
+_cell_length_c       6.425698425668791
+_cell_angle_alpha    90.0
+_cell_angle_beta     49.73953512477813
+_cell_angle_gamma    112.43017399948104
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.05197327052069432  0.025986900695282644  0.9740133187563695  1.0000
+  Be  Be1       1.0  0.333091084528129  0.6665453168855615  0.12048324433268652  1.0000
+  Be  Be2       1.0  0.6669086805003268  0.33345422937910163  0.9535757483759784  1.0000
+  Zr  Zr2       1.0  0.9480273075807143  0.9740134725397678  0.5259864195667071  1.0000
+  Be  Be3       1.0  0.3330911689755357  0.6665456557012134  0.5464257908264354  1.0000
+  Be  Be4       1.0  0.6669086215977944  0.33345448079393225  0.379515461783676  1.0000

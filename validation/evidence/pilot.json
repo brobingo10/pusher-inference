@@ -1,0 +1,179 @@
+{
+  "replay": [
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/radial/mp-1215845/3",
+      "full_grid": true,
+      "max_error_thz": 8.665984596589738e-14,
+      "relaxed_sha256": "aadfdf717d538b3c9983088561959a0e8af12a7f7b6d8dd57f6a308c265dfaf5",
+      "verification_sha256": "07206c167a3f67d2835d361c0cc5437483b40cce1ed11bc4737eaabe69c6bcab"
+    },
+    {
+      "decision": "real_space_instability",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/radial/mp-1218388/0",
+      "full_grid": false,
+      "max_error_thz": 2.4202861936828413e-14,
+      "relaxed_sha256": "42bd9500f9cece6ff7375a10ec4fa8406e7c02ad02b40a06a99d76ba74d77d6b",
+      "verification_sha256": "410ec8a18e1905787768191907c67c5d154b7bd45f6b84dba8bb516d651c8604"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/radial/mp-1218388/1",
+      "full_grid": true,
+      "max_error_thz": 2.3869795029440866e-13,
+      "relaxed_sha256": "65f6ae6167b3792349df606d0e0a3752fa31269628bb75366e1ed2b82a529ec0",
+      "verification_sha256": "d8f335c852ce44c4117b24e5ecfb3c205931583a04e93321a50558b52c21fb29"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/radial/mp-1252/1",
+      "full_grid": true,
+      "max_error_thz": 2.952083022478291e-13,
+      "relaxed_sha256": "d33c7b7294ecec679cf1e700ecc5ab4331672a447ce346e3839949f0632699f6",
+      "verification_sha256": "b5eaa20233708a26472205d683a24253b07355b55fb39f8cde38aff6f09f9775"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/radial/mp-1256/2",
+      "full_grid": true,
+      "max_error_thz": 1.7132129048746947e-13,
+      "relaxed_sha256": "bdada12f4a697b2baab1cd46e7765143f51f75a76bea66e86f283d84a04de170",
+      "verification_sha256": "edad766d30da54c786a3bca9684e9ee6bd32b527a7353230f283279d26970538"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/released/mp-1215845/2",
+      "full_grid": true,
+      "max_error_thz": 1.0958595142440686e-13,
+      "relaxed_sha256": "c5fcece7dd9f9110691bedbfc04a668088c50858722ed2691d57decc93efcd6c",
+      "verification_sha256": "0ace517fec387ca4c55450e99ae953124c1d4229d75ae441b641380e2c95c1a5"
+    },
+    {
+      "decision": "real_space_instability",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/released/mp-1218388/0",
+      "full_grid": false,
+      "max_error_thz": 3.4861002973229915e-14,
+      "relaxed_sha256": "d58f8060e8761469232d3b3799ba676a37b68b603f70791b0ef040a735bb1503",
+      "verification_sha256": "fff6a2c1cbc7ebccd8aadc176a00a14375504f4cbac59539fe0b0cf427325e12"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/released/mp-1218388/3",
+      "full_grid": true,
+      "max_error_thz": 2.2307156122280958e-13,
+      "relaxed_sha256": "43fffbea203e83dfb344616cfe6435e284cbd1ab4a033f3474d0a33ad397a166",
+      "verification_sha256": "4fd984f418a309516965dd99dfe2bb9aa4483c0fef99b7deb905a1894f8b3e05"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/released/mp-1252/0",
+      "full_grid": true,
+      "max_error_thz": 2.4685808952540356e-13,
+      "relaxed_sha256": "ed5b449bdad752617feb162eb47e349117cb3d36cf6212e6ea3f5498628e3541",
+      "verification_sha256": "5f8f367fa532fe3f56594a216fe0c03cd83688092c2c30b008fb4d06067d9366"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/extended/released/mp-1256/3",
+      "full_grid": true,
+      "max_error_thz": 4.698325062335584e-13,
+      "relaxed_sha256": "f1a89e05974790344597aac67ac041f32b831410b61655b225cf26961b888e4e",
+      "verification_sha256": "91f6ffe172d4a36290f86149df64d1841bdeb7721753c8925c894a566f52febe"
+    },
+    {
+      "decision": "real_space_instability",
+      "directory": "results/validation-6345bb63e6f7f31c/radial/mp-1095001/1",
+      "full_grid": false,
+      "max_error_thz": 1.1324274851176597e-14,
+      "relaxed_sha256": "792daac2a3d4a1db9fda4a15b0de88aac6e0a509338cf629be081be55f0f70b6",
+      "verification_sha256": "afbd116a4f7b289a78fd3c7e6f17d20cf1c442e45bc57ef9e3aa7d513e0ecd5f"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/radial/mp-1095001/3",
+      "full_grid": true,
+      "max_error_thz": 7.168571292126558e-14,
+      "relaxed_sha256": "2bf921340cde4e56d1379c1763e6ccad17dbb829212059a0c77734a85ed00c11",
+      "verification_sha256": "fea852d4cd0a19e429c61ae53670b005bd3eb28804ecf5c5e6bc60532de840a6"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/radial/mp-1518884/1",
+      "full_grid": true,
+      "max_error_thz": 6.503131366741854e-14,
+      "relaxed_sha256": "ac0fbad2adcdc50a19544f83c42a94e97608cfe5cd0b7536323b8ea766cce2ba",
+      "verification_sha256": "afa6b92f80705af3556b846cbee73dd1685d1f86ee153023f7371f88a6826633"
+    },
+    {
+      "decision": "real_space_instability",
+      "directory": "results/validation-6345bb63e6f7f31c/radial/mp-2647000/0",
+      "full_grid": false,
+      "max_error_thz": 5.10702591327572e-15,
+      "relaxed_sha256": "d60921578c5551831799f8923bc018d04fdc244e866ee4e67307841ca58c6d7d",
+      "verification_sha256": "d2bb42e8a114cf446adf52c4b026051a97148cad71f59bb4cdab55d91afdd36c"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/radial/mp-936/2",
+      "full_grid": true,
+      "max_error_thz": 1.877664690397296e-14,
+      "relaxed_sha256": "e01c204a36cf8f141d9ab46c3cf6af62ea2d3d4dc394cb4e342cf45845f6cb29",
+      "verification_sha256": "0494df6ea108b8e1331cdff2c720f874571780632e3defbe2bb6f264b6ba699d"
+    },
+    {
+      "decision": "real_space_instability",
+      "directory": "results/validation-6345bb63e6f7f31c/released/mp-1095001/1",
+      "full_grid": false,
+      "max_error_thz": 1.4654943925052066e-14,
+      "relaxed_sha256": "698a04f53b53c0315edcc5b3962d8f04b6d5ab752ab9fd3e5d4a9ed6736692ea",
+      "verification_sha256": "80a34eec98cdcd71fd44eade337247e2336be87b63dbe91af5c49aaaae35b0b0"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/released/mp-1095001/2",
+      "full_grid": true,
+      "max_error_thz": 1.0379197501464432e-13,
+      "relaxed_sha256": "55d2c3e2266193089eee629bdc97cd0568d92baeecc4eee383660b129a5f44b1",
+      "verification_sha256": "eec690c6c314cc3464a4b82719aae89ca8269dac4c9bddfb98807c7acb334028"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/released/mp-1518884/3",
+      "full_grid": true,
+      "max_error_thz": 3.441691376337985e-14,
+      "relaxed_sha256": "952037be0783cf7d0cd6b0f8371cbab7038a793c3935a8c7d12d532ceb0cc120",
+      "verification_sha256": "9ba24ea9dd74038e6c58ac97ab2b744a3b724781d6ffdb1dbd0f8ae839026043"
+    },
+    {
+      "decision": "real_space_instability",
+      "directory": "results/validation-6345bb63e6f7f31c/released/mp-2647000/2",
+      "full_grid": false,
+      "max_error_thz": 1.3322676295501878e-15,
+      "relaxed_sha256": "991ac6b98a41838c1fd38048a00ff0edaeda757bd369c10022511593a9f135e5",
+      "verification_sha256": "d01fde40ff1bc13a1d3289dbbda52e335d0e00606cbb03bfdbe88b74e214c216"
+    },
+    {
+      "decision": "qualified",
+      "directory": "results/validation-6345bb63e6f7f31c/released/mp-936/0",
+      "full_grid": true,
+      "max_error_thz": 4.6858350533085513e-14,
+      "relaxed_sha256": "3acde29d4a6c994d9e53aa536977b0a73aff281bda2fc7994b80c184ed4025e7",
+      "verification_sha256": "fbde59f919264d83ba9989735bbd3c1adc6205f67d53f6f3ec154a1f8e987b2a"
+    }
+  ],
+  "source_sha256": "efb1561cd7eab51e2b353503c780a52027d5fdf54eaa0e9f9df8274c02d79891",
+  "totals": {
+    "radial": {
+      "draws": 32,
+      "qualifying_draws": 26,
+      "qualifying_structures": 7,
+      "steps": 2158
+    },
+    "released": {
+      "draws": 32,
+      "qualifying_draws": 25,
+      "qualifying_structures": 7,
+      "steps": 2715
+    }
+  }
+}

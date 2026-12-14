@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ru3W3C2
+_chemical_formula_sum              "Ru3 W3 C2"
+_cell_length_a       2.86194382
+_cell_length_b       2.86194382
+_cell_length_c       14.543349
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999583000002
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ru  Ru1       1.0  0.8572516689584737  0.7145030547466664  0.18670684676974972  1.0000
+  Ru  Ru2       1.0  0.8557507030332407  0.7115061400760693  0.9990002410463699  1.0000
+  Ru  Ru3       1.0  0.18368075634633635  0.36735468785609054  0.8154016772104242  1.0000
+  W   W1        1.0  0.5163179968449677  0.03263584794076972  0.6616497926653414  1.0000
+  W   W2        1.0  0.01965889046534008  0.03931422854513266  0.5005262690085885  1.0000
+  W   W3        1.0  0.5256282432119039  0.05126510685892738  0.3389604470470473  1.0000
+  C   C1        1.0  0.5236118165988621  0.04722032433271406  0.09536339072518923  1.0000
+  C   C2        1.0  0.5181430595118589  0.03628973558198471  0.9024559628486489  1.0000

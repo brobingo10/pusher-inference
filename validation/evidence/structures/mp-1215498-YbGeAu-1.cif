@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       YbGeAuYbGeAu
+_chemical_formula_sum              "Yb2 Ge2 Au2"
+_cell_length_a       5.649668877512116
+_cell_length_b       4.39183549
+_cell_length_c       8.78528754
+_cell_angle_alpha    60.06859008
+_cell_angle_beta     38.967332953963066
+_cell_angle_gamma    67.17324793722989
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Yb  Yb1       1.0  1.4150591843892671e-05  0.9639128774357792  0.5362626461993931  1.0000
+  Ge  Ge1       1.0  0.37979537288088994  0.6650575552673503  0.1451489892740978  1.0000
+  Au  Au1       1.0  0.4442537514568167  0.336033243286804  0.941735321018516  1.0000
+  Yb  Yb2       1.0  1.9608431780742633e-05  0.033880838644192376  0.9659751952760638  1.0000
+  Ge  Ge2       1.0  0.6202559662227088  0.6650521037807985  0.5249194654536306  1.0000
+  Au  Au2       1.0  0.5557806724377182  0.3360253674998563  0.3859749097900884  1.0000
